@@ -12,4 +12,4 @@ I am making **[Recoil Arena](https://github.com/mehmetkutaytekoglu/recoil-arena)
 
 Tools: Unity, Unreal Engine, Blender, Claude Code, Git, Canva, Notion, basic C#.
 
-I am looking for a game design internship, in Istanbul or remote.
+I am looking for an internship at a game studio, in Istanbul or remote.
